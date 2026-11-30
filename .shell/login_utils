@@ -8,6 +8,10 @@ qtconsole() {
     fi
 }
 
+jconsole() (
+    conda activate && jupyter console "$@"
+)
+
 adbwsetup() {
     adb shell setprop service.adb.tcp.port 4444
     adb tcpip 4444
